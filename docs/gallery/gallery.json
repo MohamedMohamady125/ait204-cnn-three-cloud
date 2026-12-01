@@ -1,0 +1,170 @@
+[
+  {
+    "file": "test_7505.png",
+    "index": 7505,
+    "group": "correct",
+    "true_label": "horse",
+    "baseline": {
+      "predicted": "truck",
+      "prob": 0.7689
+    },
+    "improved": {
+      "predicted": "horse",
+      "prob": 0.9997
+    }
+  },
+  {
+    "file": "test_109.png",
+    "index": 109,
+    "group": "correct",
+    "true_label": "horse",
+    "baseline": {
+      "predicted": "horse",
+      "prob": 0.8613
+    },
+    "improved": {
+      "predicted": "horse",
+      "prob": 0.9684
+    }
+  },
+  {
+    "file": "test_9135.png",
+    "index": 9135,
+    "group": "correct",
+    "true_label": "horse",
+    "baseline": {
+      "predicted": "horse",
+      "prob": 0.9953
+    },
+    "improved": {
+      "predicted": "horse",
+      "prob": 0.9842
+    }
+  },
+  {
+    "file": "test_4575.png",
+    "index": 4575,
+    "group": "correct",
+    "true_label": "frog",
+    "baseline": {
+      "predicted": "frog",
+      "prob": 1.0
+    },
+    "improved": {
+      "predicted": "frog",
+      "prob": 0.9982
+    }
+  },
+  {
+    "file": "test_1277.png",
+    "index": 1277,
+    "group": "correct",
+    "true_label": "bird",
+    "baseline": {
+      "predicted": "dog",
+      "prob": 0.989
+    },
+    "improved": {
+      "predicted": "bird",
+      "prob": 0.6724
+    }
+  },
+  {
+    "file": "test_6907.png",
+    "index": 6907,
+    "group": "correct",
+    "true_label": "frog",
+    "baseline": {
+      "predicted": "frog",
+      "prob": 1.0
+    },
+    "improved": {
+      "predicted": "frog",
+      "prob": 0.999
+    }
+  },
+  {
+    "file": "test_2128.png",
+    "index": 2128,
+    "group": "incorrect",
+    "true_label": "deer",
+    "baseline": {
+      "predicted": "frog",
+      "prob": 0.9955
+    },
+    "improved": {
+      "predicted": "frog",
+      "prob": 0.9565
+    }
+  },
+  {
+    "file": "test_118.png",
+    "index": 118,
+    "group": "incorrect",
+    "true_label": "bird",
+    "baseline": {
+      "predicted": "bird",
+      "prob": 0.9598
+    },
+    "improved": {
+      "predicted": "frog",
+      "prob": 0.8287
+    }
+  },
+  {
+    "file": "test_1538.png",
+    "index": 1538,
+    "group": "incorrect",
+    "true_label": "cat",
+    "baseline": {
+      "predicted": "horse",
+      "prob": 0.567
+    },
+    "improved": {
+      "predicted": "ship",
+      "prob": 0.3846
+    }
+  },
+  {
+    "file": "test_1739.png",
+    "index": 1739,
+    "group": "incorrect",
+    "true_label": "airplane",
+    "baseline": {
+      "predicted": "truck",
+      "prob": 0.9992
+    },
+    "improved": {
+      "predicted": "ship",
+      "prob": 0.5677
+    }
+  },
+  {
+    "file": "test_8166.png",
+    "index": 8166,
+    "group": "incorrect",
+    "true_label": "bird",
+    "baseline": {
+      "predicted": "frog",
+      "prob": 1.0
+    },
+    "improved": {
+      "predicted": "frog",
+      "prob": 0.5485
+    }
+  },
+  {
+    "file": "test_5128.png",
+    "index": 5128,
+    "group": "incorrect",
+    "true_label": "cat",
+    "baseline": {
+      "predicted": "truck",
+      "prob": 0.7149
+    },
+    "improved": {
+      "predicted": "deer",
+      "prob": 0.6035
+    }
+  }
+]
