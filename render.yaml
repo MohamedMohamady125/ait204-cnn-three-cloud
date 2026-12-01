@@ -1,0 +1,14 @@
+# Render.com blueprint. The service currently runs on Railway because
+# the Render account was suspended at signup (appeal filed); this file
+# deploys the identical service to Render once the account is restored.
+services:
+  - type: web
+    name: ait204-cnn-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /healthz
+    envVars:
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
