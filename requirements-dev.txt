@@ -1,0 +1,6 @@
+-r api/requirements.txt
+-r requirements.txt
+torch
+torchvision
+pytest==8.3.4
+httpx==0.28.1
