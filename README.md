@@ -3,7 +3,7 @@
 **Name:** Mohamed Mohamady
 **Section:** CST-435, Search Engines and Data Mining Lecture & Lab
 **GitHub:** https://github.com/MohamedMohamady125/ait204-cnn-three-cloud
-**Streamlit Cloud URL:** (deploying: link added here before submission)
+**Streamlit Cloud URL:** https://ait204-cnn-three-cloud-jw9cb9vzytwwvvj9xnqxra.streamlit.app
 **API URL (FastAPI tier):** https://api-production-7f3bbeaf.up.railway.app
 **Hosting note:** The FastAPI service runs on Railway instead of Render.com. My Render account was auto-suspended at signup before any deploy; an appeal is filed. A ready `render.yaml` deploys the identical Docker service to Render once the account is restored.
 **Supabase project ref:** `miegngdzxmipbnldwrbn`
