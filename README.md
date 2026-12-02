@@ -8,7 +8,7 @@
 **Hosting note:** The FastAPI service runs on Railway instead of Render.com. My Render account was auto-suspended at signup before any deploy; an appeal is filed. A ready `render.yaml` deploys the identical Docker service to Render once the account is restored.
 **Supabase project ref:** `miegngdzxmipbnldwrbn`
 **Migration:** [`db/migrations/001_init.sql`](db/migrations/001_init.sql)
-**Product Presentation (video):** (link added after recording)
+**Product Presentation (video):** https://www.loom.com/share/da79958e5a61408e967bb34d8dbc606a
 **Engineering Report:** in this README, [Engineering Report](#engineering-report) below
 **Interactive docs:** https://api-production-7f3bbeaf.up.railway.app/docs
 
