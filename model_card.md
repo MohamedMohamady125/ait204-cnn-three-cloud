@@ -10,7 +10,7 @@
   cosine learning-rate schedule.
 - **Baseline:** a two-block CNN without any of those techniques, kept
   for comparison in the runs table and the Compare Models tab.
-- **Developed for:** CST-435 (), as a
+- **Developed for:** CST-435, as a
   teaching demo of CNN behavior and Grad-CAM explainability.
 
 ## Intended use
