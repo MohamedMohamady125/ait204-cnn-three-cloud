@@ -1,7 +1,7 @@
 # Three-Cloud CNN Image Classifier (CST-435)
 
 **Name:** Mohamed Mohamady
-**Section:** CST-435, Search Engines and Data Mining Lecture & Lab
+**Section:** CST-435 Lecture & Lab
 **GitHub:** https://github.com/MohamedMohamady125/ait204-cnn-three-cloud
 **Streamlit Cloud URL:** https://ait204-cnn-three-cloud-jw9cb9vzytwwvvj9xnqxra.streamlit.app
 **API URL (FastAPI tier):** https://api-production-7f3bbeaf.up.railway.app
